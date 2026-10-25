@@ -1,4 +1,4 @@
-.PHONY: help post book article serve clean
+.PHONY: help post book article flickr serve clean
 
 # Self-documenting Makefile
 # https://marmelab.com/blog/2016/02/29/auto-documented-makefile.html
@@ -16,6 +16,9 @@ book:  ## Create a new book
 article:  ## Create a new article
 	@read -p "Enter article title (slug format, e.g., dune): " SLUG; \
 	hugo new --kind article "reading/$$SLUG.md"
+
+flickr:  ## Fetch Flickr photos
+	python3 scripts/fetch_flickr.py
 
 serve:  ## Serve
 	hugo server -D
