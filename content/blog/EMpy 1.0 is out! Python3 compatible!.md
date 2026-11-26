@@ -4,6 +4,7 @@ date: 2015-04-26
 tags:
 - programming
 - python
+- EMpy
 ---
 After a long sleep, I resumed development on [Empy]({{< relref "blog/EMpy.md" >}}). The trigger was an appeal from Guido van Rossum at PyCon 2015 to package authors to support Python 3.
 

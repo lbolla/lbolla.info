@@ -4,6 +4,7 @@ date: 2007-09-27
 tags:
 - programming
 - python
+- EMpy
 ---
 [EMpy](http://empy.sourceforge.net) is out! Here is the release note:
 
