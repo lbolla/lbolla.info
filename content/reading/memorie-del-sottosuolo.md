@@ -8,7 +8,7 @@ tags:
 - italiano
 author: Fëdor Dostoevskij
 publication-date: '1864'
-rating: ''
+rating: '5'
 image: https://www.einaudi.it/content/uploads/2014/04/978880622112GRA.JPG
 external_url: https://www.einaudi.it/catalogo-libri/narrativa-straniera/narrativa-russa-e-slava/memorie-del-sottosuolo-fedor-dostoevskij-9788806221126/
 ---
