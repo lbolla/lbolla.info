@@ -19,10 +19,14 @@
       {{ $.Page.RenderString (printf `{{< rating %v>}}` .) }}
         {{ end }}
     </div>
-    {{ with $externalURL }}
-    <a href='{{ . }}' class="book-external-link" target="_blank" rel="noopener noreferrer">
+    {{ if $image }}
+      {{ with $externalURL }}
+      <a href='{{ . }}' class="book-external-link" target="_blank" rel="noopener noreferrer">
+        <img src='{{ $image }}' alt="Book Cover" class="book-cover" />
+      </a>
+      {{ else }}
       <img src='{{ $image }}' alt="Book Cover" class="book-cover" />
-    </a>
+      {{ end }}
     {{ end }}
   </div>
 </div>

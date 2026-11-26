@@ -5,7 +5,7 @@ author: Antony Burgess
 year: '2019'
 tags:
 - book
-image: https://m.media-amazon.com/images/I/71TqnpKg7yL._SL1500_.jpg
+image: "https://m.media-amazon.com/images/I/71TqnpKg7yL._SL1500_.jpg"
 rating: 4
 ---
 
