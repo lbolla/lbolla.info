@@ -17,6 +17,6 @@ external_url: https://openlibrary.org/works/OL27258W
 
 ## Why
 
-Neuromancer is a story of an AI, like other books in [the shelf]({{< relref "The Shelf.md" >}}), like [Crystal Society]({{< relref "reading/Crystal Society.md" >}}). I've been reading about AI and conscience (e.g. [the abstraction fallacy]({{< relref "reading/The Abstraction Fallacy.md" >}}) or Dreyfus's [What Computers Can't Do](https://en.wikipedia.org/wiki/What_Computers_Can%27t_Do)) and Neuromancer seemed like a good fit.
+Neuromancer is a story of an AI, like other books in [The Shelf]({{< relref "The Shelf.md" >}}), like [Crystal Society]({{< relref "reading/Crystal Society.md" >}}). I've been reading about AI and conscience (e.g. [The Abstraction Fallacy]({{< relref "reading/The Abstraction Fallacy.md" >}}) or Dreyfus's [What Computers Can't Do](https://en.wikipedia.org/wiki/What_Computers_Can%27t_Do)) and Neuromancer seemed like a good fit.
 
 I must say I'm struggling to read it. Its English is complicated, its pace incredibly fast. I may plow through it, but I am not enjoying it.
