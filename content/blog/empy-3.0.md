@@ -12,7 +12,9 @@ This week, I released a new major version 3.0 of [EMpy](https://lbolla.github.io
 
 > EMpy (ElectroMagnetic Python) is an open-source Python suite of numerical algorithms for electromagnetism, photonics, and integrated optics: isotropic and 4 × 4 anisotropic transfer matrix methods, planar/conical/anisotropic rigorous coupled-wave analysis (RCWA), finite-difference and film-mode-matching waveguide mode solvers, passive and Lorentz-reciprocal waveguide S-matrix cascades, optical ring resonators and coupled-resonator photonic circuits, liquid-crystal electro-optics, and 3D vector diffraction integrals.
 
-The full changelog is available on [GitHub](https://github.com/lbolla/EMpy/blob/master/CHANGELOG.md). Few notable improvements are:
+![Example chart](https://lbolla.github.io/EMpy/images/transfer_matrix_ar_dbr.png)
+
+The full [CHANGELOG](https://lbolla.github.io/EMpy/images/transfer_matrix_ar_dbr.png) is available on GitHub. Few notable improvements are:
 * Much better testing suite, using known analytical solutions as testing fixtures.
 * Comprehensive tests comparing degenerate cases, e.g. lossless vs lossy, isotropic vs anisotropic, etc.
 * Various bug fixes, especially in degenerate cases.
