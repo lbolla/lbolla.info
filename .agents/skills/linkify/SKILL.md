@@ -37,7 +37,7 @@ writing untouched.
    - Link relevant mentions in the existing text using Hugo's `relref` shortcode, e.g. `[Digital Garden]({{< relref "blog/Digital Garden.md" >}})` or `[The Shelf]({{< relref "The Shelf.md" >}})`.
    - Only use `relref` to link to published (`draft: false`) posts—linking a published post to a `draft: true` post causes `REF_NOT_FOUND` in production `hugo` builds.
    - Add external links only for well-known concepts/tools explicitly mentioned in the text when helpful.
-   - **Do not** rewrite the author's prose or add a `## Related` section at the bottom—tags and inline links are enough.
+   - **Do not** rewrite the author's prose or add a `## Related` section at the bottom—tags and inline links are enough. You may adjust the capitalization or spelling of a linked phrase to match its target title (e.g. `[The Shelf](...)` instead of `[the shelf](...)`).
 4. **Update `tags` in frontmatter**:
    - Pick relevant tags from the site's existing tags (`ALL TAGS`), matching their exact casing (e.g. `AI`, `pkm`, `personal`).
    - Keep any tags the author already set.
